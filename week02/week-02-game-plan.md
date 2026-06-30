@@ -36,6 +36,18 @@ quadrantChart
     เพลง/เสียงประกอบ: [0.2, 0.8]
 ```
 
+Feature ที่ควรตัดออกหรือไว้ทีหลัง: 
+- Online Leaderboard
+- ด่านเพิ่มความยาก
+
+Feature ที่ควรทำ:
+- Maze Movement
+- Ghost AI
+- Pellet & Score
+- Power Pellet & Bonus Fruit
+- เพลง/เสียงประกอบ
+
+
 ```mermaid
 gantt
     title Pac-Man — Production Timeline (6 สัปดาห์)
